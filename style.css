@@ -2698,3 +2698,70 @@ iframe{
     }
 
 }
+
+/*=========================================
+        FINAL MOBILE NAVBAR
+=========================================*/
+
+@media screen and (max-width: 768px){
+
+    .menu-toggle{
+        display:flex !important;
+        align-items:center;
+        justify-content:center;
+        width:45px;
+        height:45px;
+        font-size:32px;
+        color:#fff;
+        cursor:pointer;
+        position:relative;
+        z-index:10000;
+    }
+
+    .nav-links{
+        position:absolute !important;
+        top:80px;
+        left:0;
+        width:100% !important;
+
+        display:flex !important;
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+
+        padding:25px 0;
+
+        background:#070b16;
+
+        opacity:0 !important;
+        visibility:hidden !important;
+        pointer-events:none;
+
+        transform:translateY(-15px);
+
+        transition:all .3s ease;
+
+        z-index:9999;
+    }
+
+    .nav-links.active{
+        opacity:1 !important;
+        visibility:visible !important;
+        pointer-events:auto !important;
+        transform:translateY(0) !important;
+    }
+
+    .nav-links li{
+        width:100%;
+        text-align:center;
+    }
+
+    .nav-links a{
+        display:block;
+        width:100%;
+        padding:12px 20px;
+        color:#fff;
+        font-size:18px;
+    }
+
+}
