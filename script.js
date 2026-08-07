@@ -843,9 +843,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-/*=========================================
+/*=============================
         HAMBURGER MENU
-=========================================*/
+=============================*/
 
 const menuToggle = document.querySelector(".menu-toggle");
 const navMenu = document.querySelector(".nav-links");
@@ -854,24 +854,24 @@ if (menuToggle && navMenu) {
 
     menuToggle.addEventListener("click", () => {
 
-        // Open / close menu
+        // Open / close the menu
         navMenu.classList.toggle("active");
 
         // ALWAYS keep hamburger icon
-        menuToggle.innerHTML = '<i class="ri-menu-3-line"></i>';
+        menuToggle.innerHTML =
+            '<i class="ri-menu-3-line"></i>';
 
     });
 
-
-    // Close menu when a navigation link is clicked
+    // Close menu when a link is clicked
     document.querySelectorAll(".nav-links a").forEach(link => {
 
         link.addEventListener("click", () => {
 
             navMenu.classList.remove("active");
 
-            // Keep hamburger icon
-            menuToggle.innerHTML = '<i class="ri-menu-3-line"></i>';
+            menuToggle.innerHTML =
+                '<i class="ri-menu-3-line"></i>';
 
         });
 
